@@ -1,2 +1,4 @@
 /target
+node
+*.exe
 libnode.*
