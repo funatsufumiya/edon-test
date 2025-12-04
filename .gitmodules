@@ -1,0 +1,3 @@
+[submodule "cljs-test"]
+	path = cljs-test
+	url = https://github.com/funatsufumiya/cljs-test
