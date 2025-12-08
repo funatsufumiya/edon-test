@@ -1,6 +1,8 @@
 # edon-test
 
-See https://crates.io/crates/edon for how to use.
+Example to interop between Node.js and Rust.
+
+Check https://crates.io/crates/edon for how to use.
 
 ## Usage
 
@@ -9,5 +11,6 @@ Please copy libnode.* from https://github.com/alshdavid/libnode-prebuilt ( [Rele
 ```bash
 $ cargo run
 ```
+
 
 
